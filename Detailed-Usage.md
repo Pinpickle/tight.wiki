@@ -12,3 +12,5 @@ Plan is:
 * set up watchers or whatever that will compile assets each time you change it
 * probably alternative watcher systems - like JetBrains watchers, own preprocessor watchers...
 * remote call (??) - if you have deployment server
+
+**screenshots are welcome**
